@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../thumbnail"
+		}
+	],
+	"settings": {
+		"github.copilot.nextEditSuggestions.extendedRange": false,
+		"liveServer.settings.multiRootWorkspaceName": "Revision"
+	}
+}

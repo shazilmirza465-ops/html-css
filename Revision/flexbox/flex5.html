@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .menu-card {
+        width: 350px;
+        border: 1px solid rgb(200, 200, 200);
+        border-radius: 6px;
+        padding: 12px 16px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+        font-family: Arial, sans-serif;
+      }
+
+      .all-inboxes {
+        color: gray;
+        font-size: 12px;
+        margin: 0 0 12px 0;
+      }
+
+      .info-pic {
+        display: flex;
+        align-items: flex-start; /* Aligns image and content to the top */
+      }
+       .info-pic1 {
+        margin-top :8px;
+        display: flex;
+        align-items: flex-start; /* Aligns image and content to the top */
+      }
+       .info-pic2 {
+        margin-top: 8px;
+        display: flex;
+        align-items: flex-start; /* Aligns image and content to the top */
+      }
+      .pic {
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-right: 12px;
+      }
+
+      .info-text {
+        flex: 1; /* Absorbs remaining horizontal space */
+      }
+
+      .header-row {
+        display: flex;
+        justify-content: space-between; /* Spreads title and time apart */
+        align-items: baseline;
+      }
+
+      .text {
+        font-weight: bold;
+        margin: 0;
+        font-size: 15px;
+      }
+
+      .text1 {
+        margin: 2px 0;
+        font-weight: bold;
+        font-size: 14px;
+      }
+     
+      .fade {
+        color: gray;
+        font-size: 13px;
+        margin: 4px 0 0 0;
+      }
+
+      .time {
+        color: gray;
+        font-size: 12px;
+        margin: 0;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="menu-card">
+      <p class="all-inboxes">ALL INBOXES</p>
+      
+      <div class="info-pic">
+        <img class="pic" src="thumbnails/cateron.jpg" alt="Profile">
+        
+        <div class="info-text">
+          <!-- Nested Flexbox Row for Title + Time -->
+          <div class="header-row">
+            <p class="text">Chewy Promotions</p>
+            <p class="time">4:58pm</p>
+          </div>
+          
+          <p class="text1">Biggest sale of the year!</p>
+          <p class="fade">Hey there! we're writing to tell you about our...</p>
+        </div>
+      </div>
+      <div class="info-pic1">
+        <img class="pic" src="thumbnails/harkhushi.jpeg" alt="Profile">
+        
+        <div class="info-text">
+          <!-- Nested Flexbox Row for Title + Time -->
+          <div class="header-row">
+            <p class="text">Best Buy</p>
+            <p class="time">12:32pm</p>
+          </div>
+          
+          <p class="text1">Your Best Buy eReceipt</p>
+          <p class="fade">Thank You for shopping at Best Buy,here is...</p>
+        </div>
+      </div>
+      <div class="info-pic2">
+        <img class="pic" src="thumbnails/thumbnail.jpg" alt="Profile">
+        
+        <div class="info-text">
+          <!-- Nested Flexbox Row for Title + Time -->
+          <div class="header-row">
+            <p class="text">Netflix</p>
+            <p class="time">9:00AM</p>
+          </div>
+          
+          <p class="text1">Here what coming soon to Netflix</p>
+          <p class="fade">Brand new movies and shows,old favourites...</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .face{
+        border: 1px solid rgb(200, 200, 200);
+        border-radius: 8px;
+        padding: 16px; 
+      }
+      .book{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .cat{
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-right: 12px;
+      }
+      .name{
+        flex: 1;
+        justify-content: space-between;
+      }
+       .friend {
+        background-color: rgb(41, 118, 242);
+        color: white;
+        border: none;
+        width: 115px;
+        height: 32px;
+        font-size: 14px;
+        border-radius: 6px;
+        cursor: pointer;
+        margin-left: 12px;
+      }
+
+      .friend:hover {
+        opacity: 0.8;
+      }
+      .mess{
+         
+        background-color:gray;
+        color: rgb(0, 0, 0);
+        border: none;
+        width: 115px;
+        height: 32px;
+        font-size: 14px;
+        border-radius: 6px;
+        cursor: pointer;
+        margin-left: 12px;
+      }
+      .caty{
+        font-weight: bold;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+  <div class="face">
+    <div class="book">
+      <img class="cat" src="thumbnails/thumbnail.jpg">
+    <div class="name">
+      <p class="caty">wasooli</p>
+    </div>
+    <button class="friend">Add Friend</button>
+      <button class="mess">Message</button>
+   </div>
+  </div>
+  </body>
+</html>

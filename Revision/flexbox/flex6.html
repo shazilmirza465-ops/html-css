@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+      }
+
+      .menu {
+        width: 450px;
+        border: 1px solid rgb(200, 200, 200);
+        border-radius: 8px;
+        padding: 16px;
+      }
+
+      .image {
+        display: flex;
+        align-items: flex-start;
+      }
+
+      .profile {
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-right: 12px;
+      }
+
+      .pxt {
+        flex: 1;
+      }
+
+      /* Flexbox for Channel Name + Handle on the same line */
+      .txt {
+        display: flex;
+        align-items: center;
+        gap: 8px; /* Adds space between name and handle */
+      }
+
+      .super {
+        font-weight: bold;
+        margin: 0;
+        font-size: 15px;
+      }
+
+      .duper {
+        color: gray;
+        font-size: 14px;
+        margin: 0;
+      }
+
+      .what {
+        margin: 6px 0 12px 0;
+        font-size: 14px;
+        line-height: 1.4;
+      }
+
+      /* Flexbox Card: Keeps grey box on left, details on right */
+      .menu-card {
+        border: 1px solid rgb(200, 200, 200);
+        border-radius: 12px;
+        overflow: hidden; /* Keeps round corners smooth */
+        display: flex;    /* Enables side-by-side layout */
+        align-items: center;
+      }
+
+      .back {
+        background-color: rgb(220, 220, 220);
+        width: 100px;
+        height: 100px;
+        flex-shrink: 0; /* Prevents box from squeezing */
+      }
+
+      .flex {
+        padding: 12px;
+        flex: 1;
+      }
+
+      .youtube {
+        color: gray;
+        font-size: 13px;
+        margin: 0 0 4px 0;
+      }
+
+      .com {
+        font-size: 14px;
+        margin: 0;
+        line-height: 1.3;
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="menu">
+      
+      <!-- Top Section: Avatar + Channel Info -->
+      <div class="image">
+        <img class="profile" src="thumbnails/thumbnail.jpg" alt="Profile">
+        
+        <div class="pxt">
+          <div class="txt">
+            <p class="super">supersimple.dev</p>
+            <p class="duper">@SuperSimple.Dev</p>
+          </div>
+          <p class="what">What is backend web development? A complete overview. New video is up!</p>
+          
+          <!-- Embedded Link Card -->
+          <div class="menu-card">
+            <div class="back"></div> <!-- Grey preview square -->
+
+            <div class="flex">
+              <p class="youtube">youtube.com</p>
+              <p class="com">Backend web development - a complete overview (2021)</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </body>
+</html>

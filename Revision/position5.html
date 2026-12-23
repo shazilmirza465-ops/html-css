@@ -1,0 +1,58 @@
+  <!DOCTYPE html>
+  <html>
+    <head>
+     <style>
+        .product-container{
+            position: relative;
+            
+            display: inline-block;
+        
+        }
+        .product-image{
+            height: 400px;
+            width: 350px;
+        }
+        .promotion{
+          padding-bottom: 4px;
+          padding-top: 4px;
+          padding-left: 4px;
+          padding-right: 4px;
+          background-color: black;
+          color: aliceblue;
+          position: absolute;
+          top: 12px;
+          right: 0;
+        }
+        .overlay{
+         position: absolute;
+        bottom:0px;
+       
+        width: 350px; ;
+        height: 100px;
+        background-color: rgba(241, 245, 239, 0.8);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        }
+        .add{
+          padding-bottom: 6px;
+          padding-top: 6px;
+          padding-left: 10px;
+          padding-right: 10px;
+         border: solid 2px black;
+        }
+     </style>
+    </head>
+    <body>
+     <div class="product-container">
+      <img class="product-image" src="thumbnails/pic.jpeg">
+      <div class="promotion">20% OFF</div>
+      <div class="overlay">
+
+        <button class="add">Add to Cart</button>
+      </div>
+      </div>
+    </div>
+    </body>
+  </html>
+         

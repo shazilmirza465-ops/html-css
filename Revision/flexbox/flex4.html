@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .container {
+        display: flex;
+        align-items: center;
+      }
+
+      .pink-box {
+        background-color: lightpink;
+        height: 70px;
+        width: 100px;
+        /* Center the highlighted text inside the pink box */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .blue-box {
+        background-color: lightblue;
+        height: 70px;
+        width: 200px;
+      }
+
+      .highlighted-text {
+        background-color: black;
+        color: aliceblue;
+        margin: 0;
+        padding: 2px 6px;
+        display: inline-block; /* Fits the black background tightly around the text */
+      }
+      
+      
+        .container2 {
+      margin-top: 30px;
+      display: flex;
+      height: 70px;
+    }
+
+    .left {
+      width: 100px;
+      background-color: lightpink;
+    }
+
+    .right {
+      width: 200px;
+      background-color: lightblue;
+
+      display: flex;
+      flex-direction: column;
+    }
+
+    .row1 {
+      height: 30px;
+    }
+
+    .row2 {
+      height: 30px;
+
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .row2 div {
+      background-color: black;
+      color: white;
+    }
+      
+      
+    </style>
+  </head>
+  <body>
+
+    <div class="container">
+      <div class="pink-box">
+        <p class="highlighted-text">item1</p>
+      </div>
+      <div class="blue-box"></div>
+    </div>
+    
+  <div class="container2">
+    <div class="left">item1</div>
+
+    <div class="right">
+      <div class="row1">row1</div>
+
+      <div class="row2">
+        <div>row2</div>
+        <div>row2</div>
+      </div>
+    </div>
+  </div>
+
+      
+
+  </body>
+</html>

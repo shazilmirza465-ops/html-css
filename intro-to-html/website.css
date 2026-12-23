@@ -1,0 +1,47 @@
+.FOLLOW-button{
+        background-color: rgb(60, 106, 244);
+        color: aliceblue;
+        width: 300px; 
+        border-radius: 16px;
+        height: 70PX;
+        font-size: 40;
+        border-style: none;
+        cursor: pointer;
+        margin-left: 8px;
+       transition:box-shadow 0.15s ;}
+       .FOLLOW-button:hover{
+        box-shadow: 5px 10px 15px rgba(175, 76, 232, 0.792);
+       }
+    
+    
+    
+    .MESSAGES-button {
+        background-color: rgb(81, 79, 79);
+        width: 300px;
+        border-radius: 16px;
+        height: 70px;
+        font-size: 40px;
+        border-style: none;
+        cursor: pointer;
+        margin-left: 8px;
+        transition: box-shadow 1s;
+    }
+    .MESSAGES-button:hover{
+    box-shadow: 5px 10px 15px rgba(255, 32, 222, 0.54);
+    }
+    
+    .TWEET-button {
+    background-color: cornsilk;
+    width: 130px;
+    height: 36px;
+    font-size: 25px;
+    border-radius: 16px ;
+    border-style: none;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: box-shadow 1s;
+    }
+    
+    .TWEET-button:hover{
+     box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+    }

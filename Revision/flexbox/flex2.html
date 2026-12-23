@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .menu{
+        width: 300px;
+        border: 1px solid rgb(200, 200, 200);
+        border-radius: 6px;
+        padding: 6px 16px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+      }
+      .pic{
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-right: 12px;
+      }
+      .profile{
+        display: flex;
+        align-items: center;
+      }
+      .info{
+        flex:1;
+      }
+      .name{
+        margin: 0;
+        width: 18px;
+        font-family: Arial;
+        font-weight: bold;
+      }
+      .fade{ 
+        color: gray;
+        font-size: 14px;
+        margin: 2px 0 0 0;}
+  
+      .raid{
+         background-color: rgb(49, 109, 245);
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 6px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+      
+    </style>
+
+  </head>
+  <body>
+    <div class="menu">
+      <div class="profile">
+        <img class="pic" src="thumbnails/caty.jpg">
+      <div class="info">
+        <p class="name">Oliver</p>
+        <p class="fade">the cat popular</p>
+      </div>
+      <button class="raid">Follow</button>
+      </div>
+      <div class="profile">
+        <img class="pic" src="thumbnails/cateron.jpg">
+      <div class="info">
+        <p class="name">Mimi</p>
+        <p class="fade">sleepy cat</p>
+      </div>
+      <button class="raid">Follow</button>
+      </div>
+      <div class="profile">
+        <img class="pic" src="thumbnails/thumbnail.jpg">
+      <div class="info">
+        <p class="name">Rex</p>
+        <p class="fade">Happy Bulldog</p>
+      </div>
+      <button class="raid">Follow</button>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+p {
+    font-family: Montserrat, Arial;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.model {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.touch {
+    font-size: 16px;
+    color: rgb(16, 16, 16);
+}

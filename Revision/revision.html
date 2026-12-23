@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+      }
+
+      .card {
+        display: inline-block;
+        width: 220px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+        border-radius: 6px;
+        padding-bottom: 12px;
+        vertical-align: top;
+      }
+
+      .card + .card {
+        margin-left: 8px;
+      }
+
+      .first {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-top-left-radius: 6px;
+        border-top-right-radius: 6px;
+      }
+
+      .name {
+        font-weight: bold;
+        margin: 8px 0 2px 12px;
+      }
+
+      /* Container to hold profile pic + mutual friends text inline */
+      .mutual-container {
+        display: flex;
+        align-items: center; /* Aligns pic and text vertically */
+        margin-left: 12px;
+        margin-bottom: 12px;
+      }
+
+      .profile-pic {
+        width: 25px;
+        height: 25px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-right: 6px; /* Spacing between pic and text */
+      }
+
+      .mutual {
+        color: gray;
+        font-size: 13px;
+        margin: 0; /* Clear default paragraph margins */
+      }
+
+      .friend {
+        background-color: rgb(41, 118, 242);
+        color: white;
+        border: none;
+        width: 115px;
+        height: 32px;
+        font-size: 14px;
+        border-radius: 6px;
+        cursor: pointer;
+        margin-left: 12px;
+      }
+
+      .friend:hover {
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Card 1 -->
+    <div class="card">
+      <img class="first" src="thumbnails/caty.jpg" alt="Oliver">
+      <p class="name">Oliver</p>
+      
+      <div class="mutual-container">
+        <img class="profile-pic" src="thumbnails/cateron.jpg" alt="profile">
+        <p class="mutual">2 mutual friends</p>
+      </div>
+
+      <button class="friend">Add Friend</button>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <img class="first" src="thumbnails/cateron.jpg" alt="Rex">
+      <p class="name">Rex</p>
+      
+      <div class="mutual-container">
+        <img class="profile-pic" src="thumbnails/cateron.jpg" alt="profile">
+        <p class="mutual">3 mutual friends</p>
+      </div>
+
+      <button class="friend">Add Friend</button>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <img class="first" src="thumbnails/harkhushi.jpeg" alt="Mimi">
+      <p class="name">Mimi</p>
+      
+      <div class="mutual-container">
+        <img class="profile-pic" src="thumbnails/cateron.jpg" alt="profile">
+        <p class="mutual">4 mutual friends</p>
+      </div>
+
+      <button class="friend">Add Friend</button>
+    </div>
+
+  </body>
+</html>
